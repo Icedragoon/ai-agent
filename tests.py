@@ -17,3 +17,6 @@ def test():
     result = get_files_info("calculator", "../")
     print("Result for '../' directory:")
     print(result)
+
+if __name__ == "__main__":
+    test()
